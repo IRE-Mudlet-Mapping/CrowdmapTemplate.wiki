@@ -45,9 +45,9 @@ There are three basic steps to making crowdmap changes:
 
 This is probably the most important step as it uploads the changed map data to github. The easiest way to export the map after you have made changes is to use the command **map save all map**, this will save the map in your map folder of your Mudlet profile.
 
-There are two versions of the map you will need to upload into your pull request: the **binary map file** and the **JSON map file**.
+You will need to upload the **binary map file**.
 
-After you have your map files, log into your github account (if you haven't done
+After you have your map file, log into your github account (if you haven't done
 so already) and go to `https://github.com/<username>/CrowdmapTemplate/tree/gh-pages/Map` (`<username>` replaced by your github user name), which is a folder in your fork of the crowdmap repository.
 
 Press the `Upload files` button right above the file listing:
@@ -56,9 +56,8 @@ Press the `Upload files` button right above the file listing:
 
 There are four files that need to be uploaded/changed:
 1. The binary map file
-2. The JSON map file (save both with `map save all map`)
-3. The changelog (add a short description of change)
-4. The version (increment by 1)
+2. The changelog (add a short description of change)
+3. The version (increment by 1)
 
 Once you have completed these four changes you can commit your pull request to the main branch.
 
